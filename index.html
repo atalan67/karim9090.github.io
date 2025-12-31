@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مدونة المستقبل | الذكاء الاصطناعي والحوسبة الكمومية</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: #0f172a;
+            color: #f1f5f9;
+            line-height: 1.7;
+            padding: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        header {
+            text-align: center;
+            padding: 60px 20px;
+            background: linear-gradient(135deg, #1e40af 0%, #7c3aed 100%);
+            border-radius: 20px;
+            margin-bottom: 50px;
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
+        }
+        h1 {
+            font-size: 3.5rem;
+            margin-bottom: 15px;
+            background: linear-gradient(to right, #22d3ee, #a78bfa);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .tagline {
+            font-size: 1.4rem;
+            color: #cbd5e1;
+            margin-bottom: 30px;
+        }
+        nav {
+            background-color: #1e293b;
+            padding: 20px;
+            border-radius: 12px;
+            margin-bottom: 40px;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        nav a {
+            color: #60a5fa;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 10px 20px;
+            border-radius: 50px;
+            border: 2px solid #3b82f6;
+            transition: all 0.3s ease;
+        }
+        nav a:hover {
+            background-color: #3b82f6;
+            color: white;
+            transform: translateY(-3px);
+        }
+        .content-section {
+            background-color: #1e293b;
+            padding: 40px;
+            border-radius: 20px;
+            margin-bottom: 40px;
+            border-left: 6px solid #22d3ee;
+        }
+        h2 {
+            color: #22d3ee;
+            font-size: 2.2rem;
+            margin-bottom: 25px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid #7c3aed;
+        }
+        h3 {
+            color: #a78bfa;
+            margin: 25px 0 15px 0;
+        }
+        p {
+            margin-bottom: 20px;
+            font-size: 1.1rem;
+            color: #cbd5e1;
+        }
+        .term {
+            font-weight: bold;
+            padding: 4px 8px;
+            border-radius: 6px;
+            margin: 0 5px;
+        }
+        .ai-term {
+            background-color: #0ea5e9;
+            color: #082f49;
+        }
+        .qc-term {
+            background-color: #a855f7;
+            color: #3b0764;
+        }
+        .link-box {
+            background-color: #334155;
+            padding: 25px;
+            border-radius: 15px;
+            margin: 25px 0;
+            border: 1px solid #475569;
+        }
+        .link-box a {
+            color: #60a5fa;
+            text-decoration: none;
+            font-weight: bold;
+            display: block;
+            margin: 10px 0;
+            padding: 12px;
+            background-color: #1e293b;
+            border-radius: 10px;
+            transition: background 0.3s;
+        }
+        .link-box a:hover {
+            background-color: #3b82f6;
+            color: white;
+        }
+        .link-box a i {
+            margin-left: 10px;
+        }
+        .privacy-button {
+            text-align: center;
+            margin: 50px 0 30px 0;
+        }
+        .privacy-button a {
+            display: inline-block;
+            background: linear-gradient(135deg, #10b981, #3b82f6);
+            color: white;
+            text-decoration: none;
+            padding: 15px 35px;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(16, 185, 129, 0.3);
+        }
+        .privacy-button a:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(16, 185, 129, 0.4);
+            background: linear-gradient(135deg, #0da271, #2563eb);
+        }
+        .privacy-button i {
+            margin-left: 10px;
+        }
+        footer {
+            text-align: center;
+            padding: 30px;
+            margin-top: 30px;
+            color: #94a3b8;
+            border-top: 1px solid #334155;
+            font-size: 0.9rem;
+        }
+        .icon {
+            font-size: 1.2em;
+            margin: 0 5px;
+        }
+        @media (max-width: 768px) {
+            h1 { font-size: 2.5rem; }
+            .content-section { padding: 25px; }
+            nav { flex-direction: column; align-items: center; }
+            nav a { width: 80%; text-align: center; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1><i class="fas fa-robot icon"></i> مدونة المستقبل الرقمي <i class="fas fa-atom icon"></i></h1>
+        <p class="tagline">رحلة في أعماق <span class="term ai-term">الذكاء الاصطناعي</span> وعوالم <span class="term qc-term">الحوسبة الكمومية</span></p>
+    </header>
+
+    <nav>
+        <a href="#ai"><i class="fas fa-brain"></i> الذكاء الاصطناعي</a>
+        <a href="#qc"><i class="fas fa-atom"></i> الحوسبة الكمومية</a>
+        <a href="#resources"><i class="fas fa-link"></i> المصادر الرسمية</a>
+    </nav>
+
+    <section class="content-section" id="ai">
+        <h2><i class="fas fa-brain"></i> عالم الذكاء الاصطناعي</h2>
+        <p>يغير <span class="term ai-term">الذكاء الاصطناعي (Artificial Intelligence)</span> وجه العالم من حولنا. إنه ليس مجرد تقنية، بل هو حقبة جديدة في تاريخ البشرية.</p>
+        
+        <h3>أقسام الذكاء الاصطناعي الرئيسية</h3>
+        <p>يشمل مجال <span class="term ai-term">التعلم الآلي (Machine Learning)</span> حيث تتعلم الآلات من البيانات. أما <span class="term ai-term">التعلم العميق (Deep Learning)</span> فهو محرك الإنجازات الحديثة مثل السيارات الذاتية القيادة والترجمة الفورية.</p>
+        
+        <h3>التأثير على المستقبل</h3>
+        <p>من <span class="term ai-term">الصحة الذكية</span> إلى <span class="term ai-term">المدن الذكية</span>، سيكون الذكاء الاصطناعي الشريك الخفي في كل تقدم بشري.</p>
+    </section>
+
+    <section class="content-section" id="qc">
+        <h2><i class="fas fa-atom"></i> ثورة الحوسبة الكمومية</h2>
+        <p>إذا كان <span class="term ai-term">الذكاء الاصطناعي</span> هو "البرنامج"، فإن <span class="term qc-term">الحوسبة الكمومية (Quantum Computing)</span> هي "العتاد" الذي سيقلب كل الموازين.</p>
+        
+        <h3>كيف تعمل؟</h3>
+        <p>تعتمد على <span class="term qc-term">الكيوبت (Qubit)</span> الذي يمكن أن يكون 0 و 1 في نفس الوقت، بعكس البت التقليدي. هذه الخاصية تسمى <span class="term qc-term">التراكب الكمومي (Quantum Superposition)</span>.</p>
+        
+        <h3>التطبيقات الثورية</h3>
+        <p>من كسر أشهر أنظمة التشفير إلى تصميم أدوية جديدة في ساعات بدلاً من سنوات، ستفتح <span class="term qc-term">الحوسبة الكمومية</span> أبوابًا كانت مقفلة أمام البشرية.</p>
+    </section>
+
+    <section class="content-section" id="resources">
+        <h2><i class="fas fa-link"></i> المصادر والروابط الرسمية</h2>
+        <p>للتعمق أكثر، إليك أهم المصادر الرسمية من الشركات والمؤسسات الرائدة عالميًا:</p>
+        
+        <div class="link-box">
+            <a href="https://deepmind.com/" target="_blank"><i class="fab fa-google"></i> DeepMind (جوجل) - أبحاث الذكاء الاصطناعي المتقدمة</a>
+            <a href="https://openai.com/" target="_blank"><i class="fas fa-external-link-alt"></i> OpenAI - مبتكر ChatGPT ونماذج اللغة الضخمة</a>
+            <a href="https://www.ibm.com/quantum-computing/" target="_blank"><i class="fas fa-server"></i> IBM Quantum - منصة الحوسبة الكمومية الأكثر تقدمًا</a>
+            <a href="https://quantumai.google/" target="_blank"><i class="fab fa-google"></i> Google Quantum AI - أبحاث جوجل في الحوسبة الكمومية</a>
+            <a href="https://www.nature.com/subjects/quantum-computing" target="_blank"><i class="fas fa-book"></i> Nature Journal - أحدث الأبحاث العلمية المحكمة</a>
+        </div>
+        
+        <h3>التقاء المجالين</h3>
+        <p>يعد <span class="term ai-term">الذكاء الاصطناعي الكمومي (Quantum AI)</span> من أكثر المجالات إثارة، حيث تستخدم الحواسيب الكمومية لتسريع خوارزميات الذكاء الاصطناعي بشكل غير مسبوق.</p>
+    </section>
+
+    <div class="privacy-button">
+        <a href="koko.html"><i class="fas fa-shield-alt"></i> اقرأ سياسة الخصوصية الكاملة</a>
+    </div>
+
+    <footer>
+        <p>🎊 <strong>مبروك مرة أخرى على إطلاق موقعك!</strong> هذه البداية فقط، وسنطورها معًا.</p>
+        <p>© 2023 مدونة المستقبل الرقمي. جميع الحقوق محفوظة. | تم التصميم بحب من أجل مستقبل المعرفة.</p>
+        <p style="margin-top:15px; color:#22d3ee;">
+            <i class="fas fa-code"></i> تم تطويره بـ HTML & CSS | <i class="fas fa-rocket"></i> مستضاف على GitHub Pages
+        </p>
+    </footer>
+
+</body>
+  </html>
